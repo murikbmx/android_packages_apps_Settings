@@ -36,7 +36,8 @@ public class LteIconStylePreferenceController extends BasePreferenceController
 
     @Override
     public int getAvailabilityStatus() {
-        return AVAILABLE;
+        return MobileStatusBarPreferenceController.hasTelephony(mContext)
+                ? AVAILABLE : UNSUPPORTED_ON_DEVICE;
     }
 
     @Override

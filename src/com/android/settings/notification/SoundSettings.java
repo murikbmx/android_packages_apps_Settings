@@ -26,6 +26,7 @@ import android.os.Handler;
 import android.os.Looper;
 import android.os.Message;
 import android.os.UserHandle;
+import android.os.Vibrator;
 import android.text.TextUtils;
 
 import androidx.annotation.NonNull;
@@ -117,6 +118,12 @@ public class SoundSettings extends DashboardFragment implements OnActivityResult
         Preference phoneRingTonePreference = findPreference("phone_ringtone");
         if (phoneRingTonePreference != null && openPhoneRingtonePicker) {
             onPreferenceTreeClick(phoneRingTonePreference);
+        }
+        final Vibrator vibrator = getContext().getSystemService(Vibrator.class);
+        final Preference systemSoundsCategory =
+                findPreference("system_sounds_and_vibrations_category");
+        if (systemSoundsCategory != null && (vibrator == null || !vibrator.hasVibrator())) {
+            systemSoundsCategory.setTitle(R.string.system_sounds_category_title);
         }
         UtilsKt.forEachRecursively(getPreferenceScreen(), preference -> {
             if (preference instanceof VolumeSliderPreference) {
