@@ -122,6 +122,7 @@
 
     <lineageos.preference.SecureSettingSwitchPreference
         android:key="status_bar_mobile_type_overlay"
+        settings:controller="com.android.settings.network.MobileStatusBarPreferenceController"
         android:title="@string/status_bar_mobile_type_overlay_title"
         android:summary="@string/status_bar_mobile_type_overlay_summary"
         android:icon="@drawable/ic_network_cell"
@@ -139,6 +140,7 @@
 
     <lineageos.preference.SecureSettingSwitchPreference
         android:key="shade_ims_status"
+        settings:controller="com.android.settings.network.MobileStatusBarPreferenceController"
         android:title="@string/shade_ims_status_title"
         android:summary="@string/shade_ims_status_summary"
         android:icon="@drawable/ic_network_cell"

@@ -307,4 +307,7 @@
 
     <!-- Radio info -->
     <string name="radio_info_title">Radio info</string>
+
+    <!-- Sound settings: system sounds category title on devices without a vibrator -->
+    <string name="system_sounds_category_title">System sounds</string>
 </resources>
