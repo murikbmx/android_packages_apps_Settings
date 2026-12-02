@@ -25,6 +25,7 @@ import android.provider.Settings;
 import androidx.preference.Preference;
 
 import com.android.settings.Utils;
+import com.android.settings.flags.Flags;
 import com.android.settingslib.RestrictedSwitchPreference;
 
 /**
@@ -70,7 +71,9 @@ public class FaceSettingsKeyguardPreferenceController extends FaceSettingsPrefer
     @Override
     public int getAvailabilityStatus() {
         // When the device supports multiple biometrics auth, this preference will be unavailable.
-        return Utils.isMultipleBiometricsSupported(mContext) ? UNSUPPORTED_ON_DEVICE : AVAILABLE;
+        // With the onboarding education flag, "Use face unlock for" category replaces it.
+        return Utils.isMultipleBiometricsSupported(mContext)
+                || Flags.biometricsOnboardingEducation() ? UNSUPPORTED_ON_DEVICE : AVAILABLE;
     }
 
     @Override
