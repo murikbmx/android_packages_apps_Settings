@@ -1796,4 +1796,19 @@
         <item>Quick settings</item>
         <item>Lockscreen</item>
     </string-array>
+
+    <!-- Signature patches auto-disable timeout -->
+    <string-array name="signature_patch_timeout_entries" translatable="false">
+        <item>@string/signature_patch_timeout_1min</item>
+        <item>@string/signature_patch_timeout_5min</item>
+        <item>@string/signature_patch_timeout_15min</item>
+        <item>@string/signature_patch_timeout_never</item>
+    </string-array>
+
+    <string-array name="signature_patch_timeout_values" translatable="false">
+        <item>60000</item>
+        <item>300000</item>
+        <item>900000</item>
+        <item>0</item>
+    </string-array>
 </resources>
