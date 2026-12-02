@@ -6233,4 +6233,12 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Разрешить приложению обнаруживать HID-устройства"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Если вы предоставите доступ к HID-устройствам, вредоносные приложения смогут перепрограммировать их и поставить под угрозу безопасность вашей системы. Например, приложения могут имитировать ввод с клавиатуры или мыши, чтобы управлять системой, когда она закрыта. Предоставляйте доступ только тем приложениям, которым доверяете."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, человек, доступ, устройство"</string>
+    <string name="signature_patch_category_title">Патчи подписи</string>
+    <string name="signature_patch_switch_title">Отключить проверку подписи</string>
+    <string name="signature_patch_switch_summary">Считать подпись любого приложения верной и разрешить установку приложений с другой подписью или более низкой версией поверх существующих. Снижает безопасность и ломает Play Integrity, пока включено. Всегда отключается после перезагрузки.</string>
+    <string name="signature_patch_timeout_title">Автоотключение через</string>
+    <string name="signature_patch_timeout_1min">1 минуту</string>
+    <string name="signature_patch_timeout_5min">5 минут</string>
+    <string name="signature_patch_timeout_15min">15 минут</string>
+    <string name="signature_patch_timeout_never">Пока не выключу (или перезагрузка)</string>
 </resources>
