@@ -300,25 +300,6 @@
     </PreferenceCategory>
 
     <PreferenceCategory
-        android:key="signature_patch_category"
-        android:title="@string/signature_patch_category_title"
-        android:order="250">
-
-        <SwitchPreferenceCompat
-            android:key="signature_patch_enabled"
-            android:title="@string/signature_patch_switch_title"
-            android:summary="@string/signature_patch_switch_summary" />
-
-        <ListPreference
-            android:key="signature_patch_timeout"
-            android:title="@string/signature_patch_timeout_title"
-            android:entries="@array/signature_patch_timeout_entries"
-            android:entryValues="@array/signature_patch_timeout_values"
-            android:dependency="signature_patch_enabled" />
-
-    </PreferenceCategory>
-
-    <PreferenceCategory
         android:key="dashboard_tile_placeholder"
         android:order="300" />
 
