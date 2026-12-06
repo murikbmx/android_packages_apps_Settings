@@ -39,6 +39,7 @@ public class ChargingSpeedPreferenceController extends BasePreferenceController
 
     private HealthInterface mHealthInterface;
     private ListPreference mListPreference;
+    private Preference mSlowChargingCurrentPreference;
 
     public ChargingSpeedPreferenceController(Context context, String key) {
         super(context, key);
@@ -55,6 +56,8 @@ public class ChargingSpeedPreferenceController extends BasePreferenceController
         super.displayPreference(screen);
 
         mListPreference = screen.findPreference(getPreferenceKey());
+        mSlowChargingCurrentPreference = screen.findPreference(
+                SlowChargingCurrentPreferenceController.KEY);
 
         if (getAvailabilityStatus() == UNSUPPORTED_ON_DEVICE) {
             return;
@@ -96,8 +99,13 @@ public class ChargingSpeedPreferenceController extends BasePreferenceController
 
     @Override
     public boolean onPreferenceChange(Preference preference, Object newValue) {
-        if (mHealthInterface.setFastChargeMode(Integer.parseInt((String) newValue))) {
+        int mode = Integer.parseInt((String) newValue);
+        if (mHealthInterface.setFastChargeMode(mode)) {
             updateState(preference);
+            if (mSlowChargingCurrentPreference != null) {
+                mSlowChargingCurrentPreference.setVisible(
+                        mode == SlowChargingCurrentPreferenceController.FAST_CHARGE_MODE_NONE);
+            }
             return true;
         }
 

@@ -26,6 +26,17 @@
         <item>com.android.localtransport/.LocalTransport</item>
     </string-array>
 
+    <!-- Show the input current choice for slow (5V only) charging. Needs the
+         kernel node written by init from persist.sys.slow_charge_ma. -->
+    <bool name="config_show_slow_charging_current" translatable="false">false</bool>
+
+    <string-array name="slow_charging_current_values" translatable="false">
+        <item>1000</item>
+        <item>1500</item>
+        <item>1700</item>
+        <item>2000</item>
+    </string-array>
+
     <!-- Show battery information -->
     <bool name="config_show_battery_info" translatable="false">true</bool>
 

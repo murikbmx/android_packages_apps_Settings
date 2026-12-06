@@ -90,6 +90,16 @@
             android:title="@*lineageos.platform:string/charging_speed"
             settings:controller="com.android.settings.fuelgauge.ChargingSpeedPreferenceController"
             settings:requiresService="lineagehealth" />
+
+        <!-- Slow charging input current -->
+        <ListPreference
+            android:entries="@array/slow_charging_current_entries"
+            android:entryValues="@array/slow_charging_current_values"
+            android:key="slow_charging_current"
+            android:summary="%s"
+            android:title="@string/slow_charging_current_title"
+            settings:controller="com.android.settings.fuelgauge.SlowChargingCurrentPreferenceController"
+            settings:requiresService="lineagehealth" />
     </com.android.settingslib.widget.UntitledPreferenceCategory>
 
     <com.android.settingslib.widget.UntitledPreferenceCategory
