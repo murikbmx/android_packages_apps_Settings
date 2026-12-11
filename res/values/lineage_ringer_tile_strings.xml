@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Quick Settings tile cycling the ringer mode -->
+    <string name="ringer_mode_tile_label">Sound mode</string>
+    <string name="ringer_mode_tile_sound">Sound</string>
+    <string name="ringer_mode_tile_vibrate">Vibrate</string>
+    <string name="ringer_mode_tile_silent">Silent</string>
+</resources>

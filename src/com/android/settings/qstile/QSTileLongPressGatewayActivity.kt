@@ -31,6 +31,7 @@ import com.android.settings.network.telephony.satellite.quicksettings.SatelliteL
 import com.android.settings.network.telephony.satellite.quicksettings.SatelliteTileService
 import com.android.settings.network.telephony.satellite.quicksettings.SatelliteUtils
 import com.android.settings.overlay.FeatureFactory
+import com.android.settings.sound.qstile.RingerModeTile
 
 /** A gateway activity for handling long-press actions on Quick Settings tiles. */
 class QSTileLongPressGatewayActivity : AppCompatActivity() {
@@ -50,6 +51,14 @@ class QSTileLongPressGatewayActivity : AppCompatActivity() {
             SatelliteTileService::class.java.name -> {
                 // If component is SatelliteTileService, launch the landing page.
                 val intent = SatelliteUtils.resolveSatelliteSettingsIntent(this)
+                intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP)
+                startActivity(intent)
+                finish()
+                return
+            }
+            RingerModeTile::class.java.name -> {
+                // The ringer tile opens the sound settings, not Developer Options.
+                val intent = Intent(Settings.ACTION_SOUND_SETTINGS)
                 intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP)
                 startActivity(intent)
                 finish()

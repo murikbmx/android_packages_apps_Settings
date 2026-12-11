@@ -569,10 +569,10 @@
     <string name="ambient_display_pickup_summary" product="tablet" msgid="1638055271563107384">"Чтобы увидеть время, уведомления и другую информацию, возьмите планшет"</string>
     <string name="ambient_display_pickup_summary" product="device" msgid="964509644539692482">"Чтобы увидеть время, уведомления и другую информацию, возьмите устройство."</string>
     <string name="ambient_display_pickup_summary" product="desktop" msgid="964509644539692482">"Чтобы увидеть время, уведомления и другую информацию, возьмите устройство."</string>
-    <string name="ambient_display_tap_screen_title" product="default" msgid="4098147293617084955">"Нажать, чтобы проверить телефон"</string>
-    <string name="ambient_display_tap_screen_title" product="tablet" msgid="7748346447393988408">"Нажать, чтобы проверить планшет"</string>
-    <string name="ambient_display_tap_screen_title" product="device" msgid="5710618387229771616">"Нажмите, чтобы проверить устройство"</string>
-    <string name="ambient_display_tap_screen_title" product="desktop" msgid="5710618387229771616">"Нажмите, чтобы проверить устройство"</string>
+    <string name="ambient_display_tap_screen_title" product="default" msgid="4098147293617084955">"Двойной тап для включения экрана"</string>
+    <string name="ambient_display_tap_screen_title" product="tablet" msgid="7748346447393988408">"Двойной тап для включения экрана"</string>
+    <string name="ambient_display_tap_screen_title" product="device" msgid="5710618387229771616">"Двойной тап для включения экрана"</string>
+    <string name="ambient_display_tap_screen_title" product="desktop" msgid="5710618387229771616">"Двойной тап для включения экрана"</string>
     <string name="fingerprint_swipe_for_notifications_summary" product="default" msgid="9220919404923939167">"Чтобы увидеть уведомления, проведите вниз по сканеру отпечатков пальцев на задней панели телефона"</string>
     <string name="fingerprint_swipe_for_notifications_summary" product="tablet" msgid="8352977484297938140">"Чтобы увидеть уведомления, проведите вниз по сканеру отпечатков пальцев на задней панели планшета"</string>
     <string name="fingerprint_swipe_for_notifications_summary" product="device" msgid="3599811593791756084">"Чтобы увидеть уведомления, проведите вниз по сканеру отпечатков пальцев на задней панели устройства"</string>
