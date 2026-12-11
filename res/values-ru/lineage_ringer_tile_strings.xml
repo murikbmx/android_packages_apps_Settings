@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="ringer_mode_tile_label">Режим звука</string>
+    <string name="ringer_mode_tile_sound">Звук</string>
+    <string name="ringer_mode_tile_vibrate">Вибрация</string>
+    <string name="ringer_mode_tile_silent">Без звука</string>
+</resources>

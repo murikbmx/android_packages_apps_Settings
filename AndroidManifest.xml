@@ -5334,6 +5334,18 @@
             android:exported="true"
             android:permission="android.permission.DUMP" />
 
+        <!-- Quick Settings tile: ringer mode (sound / vibrate / silent) -->
+        <service
+            android:name=".sound.qstile.RingerModeTile"
+            android:label="@string/ringer_mode_tile_label"
+            android:icon="@drawable/ic_qs_ringer_normal"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+        </service>
+
         <!-- Quick Settings tiles for Developer Options -->
         <service
             android:name=".development.qstile.DevelopmentTiles$ShowLayout"
