@@ -58,6 +58,8 @@ class InstallUnknownAppsListModel(private val context: Context) :
         )
     override val switchifBlockedByAdminOverrideCheckedValueTo = false
     override val enhancedConfirmationKey: String = AppOpsManager.OPSTR_REQUEST_INSTALL_PACKAGES
+    override val allowedOptionTitleResId = R.string.install_unknown_apps_allow_always
+    override val deniedOptionTitleResId = R.string.install_unknown_apps_ask_every_time
 
     override fun transformItem(app: ApplicationInfo) =
         InstallUnknownAppsRecord(

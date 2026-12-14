@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="install_unknown_apps_allow_always">Разрешать всегда</string>
+    <string name="install_unknown_apps_ask_every_time">Спрашивать каждый раз</string>
+</resources>

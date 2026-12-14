@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Install unknown apps: the source may install apps without asking. [CHAR LIMIT=40] -->
+    <string name="install_unknown_apps_allow_always">Always allow</string>
+    <!-- Install unknown apps: the installer asks before each install from the source. [CHAR LIMIT=40] -->
+    <string name="install_unknown_apps_ask_every_time">Ask every time</string>
+</resources>
