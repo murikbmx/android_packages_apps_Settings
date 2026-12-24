@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="face_disabled_apps_title">Don\'t use Face Unlock in apps</string>
+    <string name="face_disabled_apps_summary">The selected apps ask for fingerprint or screen lock instead, in App Lock too</string>
+</resources>

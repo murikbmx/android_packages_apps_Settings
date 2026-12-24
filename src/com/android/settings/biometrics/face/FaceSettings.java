@@ -123,6 +123,7 @@ public class FaceSettings extends DashboardFragment {
     private FaceFeatureProvider mFaceFeatureProvider;
 
     private boolean mConfirmingPassword;
+    private boolean mOpeningDisabledApps;
     private boolean mBiometricsAuthenticationRequested;
 
     private final FaceSettingsRemoveButtonPreferenceController.Listener mRemovalListener = () -> {
@@ -319,8 +320,18 @@ public class FaceSettings extends DashboardFragment {
     }
 
     @Override
+    public boolean onPreferenceTreeClick(Preference preference) {
+        if (FaceDisabledAppsPreferenceController.KEY.equals(preference.getKey())) {
+            // Come back to this screen from the list instead of closing it.
+            mOpeningDisabledApps = true;
+        }
+        return super.onPreferenceTreeClick(preference);
+    }
+
+    @Override
     public void onStart() {
         super.onStart();
+        mOpeningDisabledApps = false;
         final boolean hasEnrolled = mFaceManager.hasEnrolledTemplates(mUserId);
         updateFaceAddAndRemovePreference(hasEnrolled);
 
@@ -495,7 +506,8 @@ public class FaceSettings extends DashboardFragment {
     public void onStop() {
         super.onStop();
 
-        if (!mEnrollController.isClicked() && !getActivity().isChangingConfigurations()
+        if (!mOpeningDisabledApps && !mEnrollController.isClicked()
+                && !getActivity().isChangingConfigurations()
                 && !mConfirmingPassword) {
             // Revoke challenge and finish
             if (mToken != null) {
